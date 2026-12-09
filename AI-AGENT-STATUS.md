@@ -11,7 +11,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Rust crate — 3 source file(s), ~599 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 3
-- **Last commit:** fix graffi test fixture (2026-12-09)
+- **Last commit:** chore: refresh agent status (2026-12-09)
 - **Working tree:** clean
 
 ## Connection status
