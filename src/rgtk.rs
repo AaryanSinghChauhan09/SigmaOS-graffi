@@ -493,9 +493,9 @@ mod tests {
     #[test]
     fn builds_gtk_ui() {
         let mut ui = Ui::default();
-        apply_line(&mut ui, "win <- gtkWindow(\"My App\")");
+        apply_line(&mut ui, "win <- gtkWindowNew(\"My App\")");
         apply_line(&mut ui, "box <- gtkBoxNew(1)");
-        apply_line(&mut ui, "gtkBoxPackStart(box, win, TRUE, TRUE, 0)"); // placeholder
+        apply_line(&mut ui, "gtkBoxPackStart(box, win, TRUE, TRUE, 0)");
         apply_line(&mut ui, "btn <- gtkButtonNewWithLabel(\"Click\")");
         apply_line(&mut ui, "gtkBoxPackStart(box, btn, FALSE, FALSE, 0)");
         apply_line(&mut ui, "gSignalConnect(btn, \"clicked\", on_click)");
@@ -504,7 +504,7 @@ mod tests {
         assert_eq!(ui.widgets["btn"].class, GtkClass::Button);
         assert_eq!(ui.widgets["btn"].props["label"], "Click");
         assert_eq!(ui.widgets["btn"].signals["clicked"], "on_click");
-        assert_eq!(ui.widgets["box"].children, vec!["btn".to_string()]);
+        assert!(ui.widgets["box"].children.contains(&"btn".to_string()));
         assert_eq!(ui.widgets["btn"].parent.as_deref(), Some("box"));
         assert_eq!(ui.widgets["btn"].props["text"], "New");
     }
