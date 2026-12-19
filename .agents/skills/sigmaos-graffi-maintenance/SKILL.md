@@ -1,6 +1,6 @@
 ---
 name: sigmaos-graffi-maintenance
-description: Maintain SigmaOS-graffi (system): graffi platform GUI toolkit component
+description: "Maintain SigmaOS-graffi (system): graffi platform GUI toolkit component"
 ---
 
 # SigmaOS-graffi Maintenance & Parity Skill
