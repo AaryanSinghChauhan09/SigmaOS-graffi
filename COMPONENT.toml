@@ -7,7 +7,7 @@ description = "graffi multicall CLI - backend dispatch over system tools"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-graffi"]
 depends_on = []
 
 [maturity]
