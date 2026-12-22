@@ -4,7 +4,7 @@ graffi platform GUI toolkit component
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-graffi`
 - **Maturity:** Implemented
 - **Language:** rust
 
